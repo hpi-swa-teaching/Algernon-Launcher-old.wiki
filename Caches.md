@@ -1,0 +1,4 @@
+```
+ALGCore clearDefaultAlgerterms.
+ALGIconFactory resetInstance.
+```
