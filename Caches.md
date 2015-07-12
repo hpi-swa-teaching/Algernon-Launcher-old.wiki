@@ -1,5 +1,4 @@
+###Clear caches:
 ```
-ALGCache clearAlgernonCaches
-ALGCore clearDefaultAlgerterms.
-ALGIconFactory resetInstance.
+ALGCache clearAlgernonCaches.
 ```
