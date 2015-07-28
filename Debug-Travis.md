@@ -1,5 +1,5 @@
 1. Download the [4.6 image] (http://squeak.org/downloads/)
-2. Run the following steps in the workspace (Important: Only execute them seperate!)
+2. Run the following steps in the workspace (Important: Only execute them separately!)
 
 ```Smalltalk
 "Get the Metacello configuration (for Squeak users)"
