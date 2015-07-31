@@ -35,7 +35,7 @@ Metacello new
   onConflict: [:ex | ex allow];
   load.
 
-" You may want save your image here... "
+" You may want to save your image here... "
 
 "---------------------------------------"
 Metacello new
